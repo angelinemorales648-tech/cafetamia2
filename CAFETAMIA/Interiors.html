@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cafe Tamia | Interior Designs</title>
+
+<style>
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* DARK FULL BACKGROUND */
+body {
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: black;
+}
+
+/* HEADER CAPTION */
+.header {
+  text-align: center;
+  padding: 70px 20px 30px;
+}
+
+.header h1 {
+  font-size: 2.6rem;
+  letter-spacing: 2px;
+  color: goldenrod;
+}
+
+.header p {
+  margin-top: 12px;
+  font-size: 1.1rem;
+  color: #ccc;
+}
+
+/* GALLERY GRID */
+.gallery {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 18px;
+}
+
+/* IMAGE STYLE */
+.gallery img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 14px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  filter: brightness(0.9);
+}
+
+.gallery img:hover {
+  transform: scale(1.06);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.8);
+  filter: brightness(1);
+}
+
+/* MOBILE */
+@media (max-width: 600px) {}
+  .header h1 {
+    font-size: 1.9rem;
+  }
+
+  .header p {
+    font-size: 1rem;
+  }
+
+  .gallery img {
+    height: 180px;
+  }
+
+  footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #000; /* Keep footer black */
+  color: #fff; /* Default text white */
+  margin-top: 40px;
+}
+
+footer a {
+  color: #fff; /* Make Back to Main Menu link white */
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+
+}
+</style>
+</head>
+
+<body>
+
+  <!-- CAPTION -->
+  <div class="header">
+    <h1></h1>
+    <p>Step into Cafe Tamia — where warm interiors, soft lighting, and cozy details create the perfect place to relax. 
+        More than a café — Cafe Tamia’s interiors are crafted for comfort, conversation, and unforgettable coffee moments.</p>
+  </div>
+
+  <!-- IMAGE GALLERY -->
+  <div class="gallery">
+    <img src="1.jpg" alt="Cafe Interior 1">
+    <img src="2.jpg" alt="Cafe Interior 2">
+    <img src="3.jpg" alt="Cafe Interior 3">
+    <img src="4.jpg" alt="Cafe Interior 4">
+    <img src="5.jpg" alt="Cafe Interior 5">
+    <img src="6.jpg" alt="Cafe Interior 6">
+    <img src="7.jpg" alt="Cafe Interior 7">
+    <img src="8.jpg" alt="Cafe Interior 8">
+    
+  </div>
+
+  <!-- Footer -->
+  <footer>
+     <a href="index.html">Back to Home</a>
+  </footer>
+
+</body>
+</html>
